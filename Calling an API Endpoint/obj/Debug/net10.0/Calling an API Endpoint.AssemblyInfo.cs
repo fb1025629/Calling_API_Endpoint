@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Calling an API Endpoint")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9416fe4a7c0c99dce2bea039a8f82a7a2c351c88")]
 [assembly: System.Reflection.AssemblyProductAttribute("Calling an API Endpoint")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Calling an API Endpoint")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

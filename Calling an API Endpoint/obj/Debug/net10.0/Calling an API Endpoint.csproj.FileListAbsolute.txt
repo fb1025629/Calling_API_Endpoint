@@ -12,3 +12,18 @@ C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling an API Endpoint\Calling
 C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling an API Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.pdb
 C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling an API Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.genruntimeconfig.cache
 C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling an API Endpoint\Calling an API Endpoint\obj\Debug\net10.0\ref\Calling an API Endpoint.dll
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\bin\Debug\net10.0\Calling an API Endpoint.exe
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\bin\Debug\net10.0\Calling an API Endpoint.deps.json
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\bin\Debug\net10.0\Calling an API Endpoint.runtimeconfig.json
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\bin\Debug\net10.0\Calling an API Endpoint.dll
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\bin\Debug\net10.0\Calling an API Endpoint.pdb
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.AssemblyInfoInputs.cache
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.AssemblyInfo.cs
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.csproj.CoreCompileInputs.cache
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.sourcelink.json
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.dll
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\refint\Calling an API Endpoint.dll
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.pdb
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\Calling an API Endpoint.genruntimeconfig.cache
+C:\Users\finnb\OneDrive\cis- 120 Cl\Programing 1\Calling_API_Endpoint\Calling an API Endpoint\obj\Debug\net10.0\ref\Calling an API Endpoint.dll

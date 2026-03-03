@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling an API Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj": {}
+    "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling_API_Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj": {}
   },
   "projects": {
-    "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling an API Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj": {
+    "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling_API_Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling an API Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj",
+        "projectUniqueName": "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling_API_Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj",
         "projectName": "Calling an API Endpoint",
-        "projectPath": "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling an API Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj",
+        "projectPath": "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling_API_Endpoint\\Calling an API Endpoint\\Calling an API Endpoint.csproj",
         "packagesPath": "C:\\Users\\finnb\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling an API Endpoint\\Calling an API Endpoint\\obj\\",
+        "outputPath": "C:\\Users\\finnb\\OneDrive\\cis- 120 Cl\\Programing 1\\Calling_API_Endpoint\\Calling an API Endpoint\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\finnb\\AppData\\Roaming\\NuGet\\NuGet.Config",
